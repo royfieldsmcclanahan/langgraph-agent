@@ -1,0 +1,8 @@
+langgraph
+langchain
+python-dotenv
+langchain-community
+langchain-huggingface
+transformers
+accelerate
+torch --index-url https://download.pytorch.org/whl/cu126
